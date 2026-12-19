@@ -1,0 +1,13 @@
+Evaluation criterion,Original model (M0),Improved model (M3)
+Architecture,CIDNet (original),CIDNet (unchanged); augmentation + exposure loss in training
+Dataset,LOLv1: 440 train / 45 val / 15 test,same
+Clean input: PSNR / SSIM / LPIPS,23.839 / 0.8489 / 0.1152,23.768 / 0.8449 / 0.1260
+Clean input: GT-mean PSNR,27.242,27.073
+Noise sigma 2,22.411 / 0.7669 / 0.2030,23.336 / 0.8111 / 0.1609
+Noise sigma 5,18.206 / 0.4144 / 0.5993,22.258 / 0.7503 / 0.2507
+Brightness x0.5,20.013 / 0.7987 / 0.2092,22.727 / 0.8196 / 0.1733
+Brightness x1.5,21.226 / 0.8094 / 0.1396,23.342 / 0.8387 / 0.1235
+Unseen noise sigma 8,16.102 / 0.2469 / 0.8827,20.890 / 0.6678 / 0.3766
+"Brightness error, clean",12.9%,12.7%
+Training time,5.33 h,6.27 h
+Inference time per image (T4),101.4 ms,99.2 ms
